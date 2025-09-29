@@ -1,0 +1,355 @@
+*{
+	box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+html {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main.apresentacao_conteudo_lancamento {
+    flex-grow: 1; /* Faz o conteúdo principal crescer e empurrar o rodapé para baixo */
+}
+
+main.apresentacao_conteudo_contato{
+	flex-grow: 1;
+}
+
+
+
+
+.cabecalho{
+    display: flex;
+	background-color: purple;
+	height: 80px;
+	align-items: center;
+	justify-content: space-between;
+   
+   
+}
+.menu_cabecalho{
+	list-style: none;
+	margin-right: 40%;
+	
+}
+
+.link_menu{
+  font-family: "Krona One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  padding: 1em;
+  color: white;
+}
+
+/*Parte index*/
+.apresentacao_conteudo{
+	display: flex;
+	justify-content: center;
+	margin-top: 5%;
+	
+	
+}
+
+.conteudo_imagem{
+	align-items: center;
+	width: 100%;
+}
+
+
+
+.paragrafo-conteudo{
+	text-align: center;
+	font-style: italic;
+	font-size: 1.3em;
+}
+
+
+
+
+.rodape{
+	display: flex;
+	left: 0;           
+    width: 100%;      
+	background-color: purple;
+	padding: 1%;
+	margin-top: 5em;
+    justify-content: space-between;
+}
+.secao_rodape-redes{
+	display: flex;
+	gap: 1em;
+}
+
+
+
+.paragrafo__rodape{
+	margin-top: 1em;
+	color: white;
+	font-style: bold;
+	font-weight: 900;
+    
+}
+
+
+
+/*Seção para lançamento*/
+.tabela_carros{
+	display: flex;
+	justify-content: center;
+	margin-top: 100px;
+	border-collapse: separate; 
+    border-spacing: 5em 1em;  
+	
+
+}
+
+
+
+.container_botao{
+	display: flex;
+	justify-content: center;
+	margin-top: 50px;
+	
+	
+}
+
+
+
+.checkbox_tabela{
+	margin-right: 10px;
+	width: 20px;
+	height: 20px;
+	cursor: pointer;
+	
+	
+}
+
+.botao_lancamento{
+	width: 15%;
+	padding: 1.1%;
+	background-color: #4B0082;
+	color: white;
+	border: none;
+	border-radius: 9%;
+	cursor: pointer; 
+	transition: all 0.3s ease;
+	text-align: center;
+	
+}
+
+.botao_lancamento:hover {
+	background-color: #4B0082; /* Um tom de roxo mais escuro (índigo) */
+	transform: scale(1.05); /* Aumenta o tamanho do botão em 5% */
+	box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2); /* Adiciona uma leve sombra */
+}
+
+
+
+
+
+/*Parte de contato*/
+.apresentacao_conteudo_contato{
+	display: flex;
+	justify-content: center;
+	margin-top: 10vh;
+}
+
+
+
+.formulario_contato{
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+	margin-left: 10em;
+	margin-top: 3em;
+	
+	
+}
+
+.imagem_contato{
+	width: 30%;
+	height: 50%;
+	
+}
+
+
+
+.formulario__elemento{
+	height: 2.3em;
+	border-radius: 10px	;
+	width: 30em;
+	
+}
+
+.botao_enviar{
+	width: 50%;
+	padding: 4%;
+	margin-left: 110px;
+	background-color: #4B0082;
+	color: white;
+	border: none; 
+    cursor: pointer; 
+    transition: all 0.3s ease;
+}
+
+.botao_enviar:hover {
+    background-color: #4B0082; /* Um tom de roxo mais escuro (índigo) */
+    transform: scale(1.05); /* Aumenta o tamanho do botão em 5% */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2); /* Adiciona uma leve sombra */
+}
+
+
+
+
+/* ========================= */
+/*   RESPONSIVIDADE CELULAR  */
+/* ========================= */
+@media (max-width: 480px) {
+  /* --- Cabeçalho --- */
+  .cabecalho {
+    flex-direction: column;
+    height: auto;
+    padding: 1em;
+    text-align: center;
+  }
+
+  .menu_cabecalho {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+  /* --- Conteúdo principal (index) --- */
+  .apresentacao_conteudo {
+    flex-direction: column;
+    align-items: center;
+    margin-top: 15%;
+    padding: 0 1em;
+  }
+
+  .conteudo_imagem {
+     width: 100%;
+     max-width: 400px;
+     height: auto;
+  }
+
+  .paragrafo-conteudo {
+    font-size: 1.1em;
+    margin-top: 1em;
+  }
+
+  /* --- Seção de lançamento --- */
+  .tabela_carros {
+    display: flex;
+    flex-direction: column; /* cada item em coluna */
+    align-items: center;
+    margin-top: 50px;
+    border-spacing: 0; /* remove espaçamento de tabela */
+  }
+
+  .tabela_carros td, 
+  .tabela_carros th {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+     gap: 0.5em;
+     margin-bottom: 2em;
+     border: none;
+  }
+
+  .tabela_carros img {
+     width: 100%;
+     margin-bottom: 0.5em;
+  }
+
+  .container_botao {
+    flex-direction: column;
+    gap: 1em;
+    margin-top: 30px;
+	  align-items: center;
+	  margin-bottom: 10%;
+  }
+
+  .botao_lancamento {
+    width: 60%;
+    padding: 1em;
+  }
+
+  .checkbox_tabela {
+    margin: 0.5em 0;
+  }
+
+  /* --- Formulário de contato --- */
+  .apresentacao_conteudo_contato {
+	flex-direction: column;
+	align-items: center;
+	margin-top: 5%;
+	padding: 0 1em;
+  }
+
+  .imagem_contato{
+	width: 80%;
+  }
+  .formulario_contato {
+    margin: 0;
+    width: 100%;
+    align-items: center;
+  }
+
+  .formulario__elemento {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .botao_enviar {
+    width: 80%;
+    margin: 0 auto;
+	margin-bottom: 1em;
+  }
+
+  /* --- Rodapé --- */
+  .rodape {
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+    margin-top: auto;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
